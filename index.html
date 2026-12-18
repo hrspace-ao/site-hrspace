@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HRspace | Computadores &amp; Assistência Técnica Especializada</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header id="header">
+    <div class="container navbar">
+      <a href="#inicio" class="logo">
+        <img src="/img/logo.png" width="100px" alt="">
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#inicio" class="active">Início</a></li>
+          <li><a href="#servicos">Assistência</a></li>
+          <li><a href="#equipamentos">Equipamentos</a></li>
+          <!--<li--><a href="#solucoes">Especialidades</a></li-->
+          <li><a href="#">Loja</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contactos">Contactos</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contactos" class="btn-header-cta">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <span>Agendar Reparação</span>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content" data-aos="fade-up">
+
+        <h1>Encontre o Computador Ideal ou <span>Repare o Seu Hoje.</span></h1>
+
+        <p class="hero-subtitle">
+          Na <strong>HRspace</strong> unimos equipamentos de alto desempenho a diagnóstico técnico transparente, manutenção preventiva e reparação especializada para particulares e empresas.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#contactos" class="btn-primary btn-lg">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <span>Solicitar Assistência</span>
+          </a>
+          <a href="#equipamentos" class="btn-secondary-hero btn-lg">
+            <i class="fa-solid fa-laptop"></i>
+            <span>Ver Equipamentos</span>
+          </a>
+        </div>
+
+        <!--div class="hero-pills" data-aos="fade-up" data-aos-delay="180">
+          <a href="#como-funciona" class="hero-pill">
+            <span>Diagnóstico Rápido</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#equipamentos" class="hero-pill">
+            <span>Portáteis &amp; Desktops</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contactos" class="hero-pill">
+            <span>Suporte Empresarial</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </!--div>
+      </div-->
+
+      <!-- Rotating Badge 
+      <div class="hero-badge-wrap" data-aos="zoom-in" data-aos-delay="220">
+        <a href="#como-funciona" class="rotating-badge" title="Ver como funciona a assistência">
+          <svg viewBox="0 0 100 100">
+            <defs>
+              <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+            </defs>
+            <text>
+              <textPath href="#circlePath">
+                DIAGNÓSTICO • GARANTIA • HRSPACE •
+              </textPath>
+            </text>
+          </svg>
+          <div class="badge-center-icon">
+            <i class="fa-solid fa-wrench"></i>
+          </div>
+        </a>
+      </div>
+    </div>-->
+  </section>
+
+  <!-- ================= SERVICES & CATEGORIES (DARK SECTION) ================= -->
+  <section class="section-dark" id="servicos">
+    <div class="container">
+      <div class="section-header-center" data-aos="fade-up">
+        <span class="section-eyebrow">Soluções Completas em Informática</span>
+        <h2 class="section-title">Explore os Nossos <span>Serviços Técnicos</span></h2>
+        <p class="section-desc">
+          Desde manutenção corretiva de placas e ecrãs até montagem de estações de trabalho e contratos para empresas.
+        </p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="category-icon">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+          <h3>Reparação Hardware</h3>
+          <p>Ecrãs, teclados, baterias, fontes e placas</p>
+        </div>
+
+        <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="category-icon">
+            <i class="fa-solid fa-gauge-high"></i>
+          </div>
+          <h3>Upgrade &amp; SSD</h3>
+          <p>Expansão de RAM, SSD NVMe e pasta térmica</p>
+        </div>
+
+        <div class="category-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="category-icon">
+            <i class="fa-brands fa-windows"></i>
+          </div>
+          <h3>Sistemas &amp; Software</h3>
+          <p>Instalação limpa, drivers e remoção de vírus</p>
+        </div>
+
+        <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="category-icon">
+            <i class="fa-solid fa-desktop"></i>
+          </div>
+          <h3>Montagem Sob Medida</h3>
+          <p>PCs para escritório, edição e gaming</p>
+        </div>
+
+        <div class="category-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="category-icon">
+            <i class="fa-solid fa-building-shield"></i>
+          </div>
+          <h3>Suporte Empresas</h3>
+          <p>Manutenção preventiva do parque informático</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS SHOWCASE (WHITE SECTION) ================= -->
+  <section class="section-light" id="equipamentos">
+    <div class="container">
+      <div class="listing-top-bar" data-aos="fade-up">
+        <div>
+          <span class="section-eyebrow">Catálogo HRspace</span>
+          <h2 class="section-title">Equipamentos e Soluções <span>em Destaque</span></h2>
+        </div>
+
+        <div class="filter-pills">
+          <button class="filter-btn active" data-filter="all">
+            <i class="fa-solid fa-border-all"></i> <span>Todos</span>
+          </button>
+          <button class="filter-btn" data-filter="portatil">
+            <i class="fa-solid fa-laptop"></i> <span>Portáteis</span>
+          </button>
+          <button class="filter-btn" data-filter="desktop">
+            <i class="fa-solid fa-computer"></i> <span>Desktops</span>
+          </button>
+          <button class="filter-btn" data-filter="upgrade">
+            <i class="fa-solid fa-memory"></i> <span>Upgrades</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1 -->
+        <article class="product-card" data-category="portatil" data-aos="fade-up" data-aos-delay="50">
+          <div class="product-img-wrap">
+            <span class="product-tag">Pronto a Trabalhar</span>
+            <button class="product-fav" aria-label="Favorito">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80" alt="Portátil Profissional" />
+          </div>
+          <div class="product-body">
+            <div class="product-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span>5.0 (Garantia HRspace)</span>
+            </div>
+            <h3>Portátil Corporativo Pro 15"</h3>
+            <p class="product-meta-loc">
+              <i class="fa-solid fa-circle-check"></i> Disponível • Testado em bancada
+            </p>
+            <p class="product-desc">
+              Ideal para gestão, programação, estudos universitários e trabalho remoto contínuo.
+            </p>
+            <div class="product-specs">
+              <span><i class="fa-solid fa-microchip"></i> Core i7</span>
+              <span><i class="fa-solid fa-memory"></i> 16GB RAM</span>
+              <span><i class="fa-solid fa-hard-drive"></i> 512GB SSD</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                Sob Consulta
+                <small>Novo / Recondicionado A+</small>
+              </div>
+              <a href="#contactos" class="btn-dark-pill" onclick="preselectSubject('Comprar equipamento', 'Portátil Corporativo Pro 15')">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span>Encomendar</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card" data-category="desktop" data-aos="fade-up" data-aos-delay="120">
+          <div class="product-img-wrap">
+            <span class="product-tag">Estação de Trabalho</span>
+            <button class="product-fav" aria-label="Favorito">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80" alt="Desktop Workstation" />
+          </div>
+          <div class="product-body">
+            <div class="product-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span>5.0 (Montagem HRspace)</span>
+            </div>
+            <h3>Workstation HRspace Studio</h3>
+            <p class="product-meta-loc">
+              <i class="fa-solid fa-circle-check"></i> Montagem personalizada
+            </p>
+            <p class="product-desc">
+              Estabilidade máxima e refrigeração otimizada para design, CAD, arquitetura e produtividade.
+            </p>
+            <div class="product-specs">
+              <span><i class="fa-solid fa-microchip"></i> Ryzen 7</span>
+              <span><i class="fa-solid fa-memory"></i> 32GB RAM</span>
+              <span><i class="fa-solid fa-hard-drive"></i> 1TB NVMe</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                Sob Consulta
+                <small>Configuração flexível</small>
+              </div>
+              <a href="#contactos" class="btn-dark-pill" onclick="preselectSubject('Upgrade / Montagem', 'Workstation HRspace Studio')">
+                <i class="fa-solid fa-sliders"></i>
+                <span>Configurar</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card" data-category="upgrade" data-aos="fade-up" data-aos-delay="190">
+          <div class="product-img-wrap">
+            <span class="product-tag">Kit Performance</span>
+            <button class="product-fav" aria-label="Favorito">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+            <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80" alt="Componentes SSD e RAM" />
+          </div>
+          <div class="product-body">
+            <div class="product-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4.9 (Instalação Inclusa)</span>
+            </div>
+            <h3>Pack Upgrade Turbo SSD + RAM</h3>
+            <p class="product-meta-loc">
+              <i class="fa-solid fa-bolt"></i> Mais velocidade no arranque e multitarefa
+            </p>
+            <p class="product-desc">
+              Inclui SSD de alta velocidade, migração dos seus ficheiros e limpeza térmica completa.
+            </p>
+            <div class="product-specs">
+              <span><i class="fa-solid fa-hard-drive"></i> SSD NVMe</span>
+              <span><i class="fa-solid fa-fan"></i> Limpeza</span>
+              <span><i class="fa-solid fa-shield"></i> Garantia</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                Sob Consulta
+                <small>Mão de obra incluída</small>
+              </div>
+              <a href="#contactos" class="btn-dark-pill" onclick="preselectSubject('Upgrade / Montagem', 'Pack Upgrade Turbo SSD + RAM')">
+                <i class="fa-solid fa-wrench"></i>
+                <span>Solicitar</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPANDING SPECIALTIES SHOWCASE (DARK SECTION) ================= -->
+  <section class="section-dark" id="solucoes">
+    <div class="container">
+      <div class="section-header-center" data-aos="fade-up">
+        <span class="section-eyebrow">Áreas de Atuação</span>
+        <h2 class="section-title">Especialidades da Nossa <span>Bancada &amp; Loja</span></h2>
+        <p class="section-desc">
+          Toque ou clique em cada painel para ver como a HRspace cuida da sua infraestrutura tecnológica.
+        </p>
+      </div>
+
+      <div class="showcase-accordion" data-aos="fade-up" data-aos-delay="100">
+        <div class="accordion-panel active" style="background-image: url('https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=80');">
+          <div class="accordion-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+          <div class="accordion-info">
+            <span>Bancada Especializada</span>
+            <h3>Diagnóstico &amp; Reparação de Portáteis</h3>
+            <p>Substituição de ecrãs, teclados, dobradiças, conectores de carga e recuperação de sistemas.</p>
+          </div>
+        </div>
+
+        <div class="accordion-panel" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80');">
+          <div class="accordion-arrow"><i class="fa-solid fa-microchip"></i></div>
+          <div class="accordion-info">
+            <span>Manutenção Preventiva</span>
+            <h3>Limpeza Interna &amp; Troca Térmica</h3>
+            <p>Reduza o sobreaquecimento e o ruído excessivo prolongando a vida útil dos componentes.</p>
+          </div>
+        </div>
+
+        <div class="accordion-panel" style="background-image: url('https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=1200&q=80');">
+          <div class="accordion-arrow"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="accordion-info">
+            <span>Venda Consultiva</span>
+            <h3>Computadores para Empresas &amp; Home Office</h3>
+            <p>Aconselhamento técnico para adquirir exatamente a máquina certa para o seu orçamento.</p>
+          </div>
+        </div>
+
+        <div class="accordion-panel" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80');">
+          <div class="accordion-arrow"><i class="fa-solid fa-network-wired"></i></div>
+          <div class="accordion-info">
+            <span>Suporte Corporativo B2B</span>
+            <h3>Assistência Contínua para Escritórios</h3>
+            <p>Atendimento prioritário, backup seguro e manutenção periódica do parque informático.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT US (WHITE SECTION) ================= -->
+  <section class="section-light" id="sobre">
+    <div class="container about-grid">
+      <div class="about-visual" data-aos="fade-right">
+        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=80" alt="Técnico HRspace reparando computador" />
+        <div class="about-stat-card">
+          <strong>100% Transparente</strong>
+          <span>Orçamento aprovado antes de qualquer intervenção</span>
+        </div>
+      </div>
+
+      <div data-aos="fade-left">
+        <span class="section-eyebrow">Quem Somos</span>
+        <h2 class="section-title">Tecnologia com Rigor Técnico e <span>Atendimento Claro</span></h2>
+        <p class="about-text">
+          A <strong>HRspace</strong> nasceu para resolver o dia a dia digital de profissionais, estudantes, criadores e empresas. Combinamos a venda de computadores e periféricos selecionados com uma bancada técnica preparada para diagnósticos precisos e reparações duradouras.
+        </p>
+        <p class="about-text">
+          Explicamos de forma simples o estado real do seu equipamento — sem trocas desnecessárias de peças e com garantia em cada serviço realizado.
+        </p>
+
+        <ul class="about-checklist">
+          <li><i class="fa-solid fa-circle-check"></i> <span>Diagnóstico técnico detalhado</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>Garantia em peças e serviços</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>Atendimento particular e B2B</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>Suporte pós-venda dedicado</span></li>
+        </ul>
+
+        <a href="#contactos" class="btn-primary btn-lg">
+          <i class="fa-solid fa-headset"></i>
+          <span>Falar com um Especialista</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS (DARK SECTION) ================= -->
+  <section class="section-dark" id="como-funciona">
+    <div class="container">
+      <div class="section-header-center" data-aos="fade-up">
+        <span class="section-eyebrow">Processo Simples e Seguro</span>
+        <h2 class="section-title">Como Funciona a <span>Assistência Técnica</span></h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card" data-aos="fade-up" data-aos-delay="50">
+          <span class="step-num">01</span>
+          <h3>Contacto e Triagem</h3>
+          <p>Descreve o problema pelo formulário, WhatsApp ou traz o equipamento até à HRspace.</p>
+        </div>
+
+        <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="step-num">02</span>
+          <h3>Diagnóstico Técnico</h3>
+          <p>Analisamos o hardware e o sistema para identificar a origem exata da falha.</p>
+        </div>
+
+        <div class="step-card" data-aos="fade-up" data-aos-delay="150">
+          <span class="step-num">03</span>
+          <h3>Orçamento Claro</h3>
+          <p>Enviamos o valor e prazo estimado. Só avançamos após a sua aprovação.</p>
+        </div>
+
+        <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+          <span class="step-num">04</span>
+          <h3>Reparação e Testes</h3>
+          <p>Executamos o serviço e realizamos testes de estabilidade e temperatura.</p>
+        </div>
+
+        <div class="step-card" data-aos="fade-up" data-aos-delay="250">
+          <span class="step-num">05</span>
+          <h3>Entrega e Garantia</h3>
+          <p>Recebe o computador pronto a usar, com garantia e recomendações de uso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ & CONTACT FORM (SOFT LIGHT SECTION) ================= -->
+  <section class="section-soft" id="contactos">
+    <div class="container faq-contact-grid">
+      <!-- FAQ Column -->
+      <div data-aos="fade-right">
+        <span class="section-eyebrow">Dúvidas Frequentes</span>
+        <h2 class="section-title">Perguntas <span>Frequentes</span></h2>
+        <p class="faq-intro">
+          Respostas rápidas sobre prazos, garantia, segurança de dados e compras na HRspace.
+        </p>
+
+        <div class="faq-item open">
+          <button class="faq-question" type="button">
+            <span>Como sei se compensa reparar ou comprar outro computador?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Após o diagnóstico técnico, comparamos o custo da reparação com o valor e desempenho atual da máquina para lhe recomendar a opção mais económica e vantajosa.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span>Os meus ficheiros ficam seguros durante a reparação?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Sim, seguimos protocolos rigorosos de privacidade e manuseamento. Caso seja necessária formatação ou troca de disco, realizamos backup prévio mediante solicitação.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span>Fazem orçamento antes de reparar?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Sem dúvida. Nenhum serviço ou substituição de peça é feito sem a sua aprovação prévia do orçamento detalhado.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span>Atendem empresas e escritórios?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Sim, fornecemos computadores, upgrades em lote e suporte técnico preventivo ou corretivo para empresas.
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact / Quote Form -->
+      <div class="contact-card" data-aos="fade-left">
+        <h3>Pedir Orçamento ou Agendar</h3>
+        <p>Preencha os dados abaixo e a equipa técnica da <strong>HRspace</strong> responde rapidamente.</p>
+
+        <form id="contactForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="clientName">Nome Completo *</label>
+              <input type="text" id="clientName" placeholder="Seu nome" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientPhone">Telefone / WhatsApp *</label>
+              <input type="tel" id="clientPhone" placeholder="+244 9XX XXX XXX" required />
+            </div>
+
+            <div class="form-group">
+              <label for="serviceType">Tipo de Pedido</label>
+              <select id="serviceType">
+                <option value="Reparação / Assistência">Reparação / Assistência Técnica</option>
+                <option value="Comprar equipamento">Comprar Computador / Periférico</option>
+                <option value="Upgrade / Montagem">Upgrade (SSD/RAM) ou Montagem</option>
+                <option value="Atendimento empresarial">Suporte para Empresas</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="deviceModel">Marca / Modelo (Opcional)</label>
+              <input type="text" id="deviceModel" placeholder="Ex: HP ProBook, Dell, Lenovo..." />
+            </div>
+
+            <div class="form-group full">
+              <label for="messageDetails">Descrição do Problema ou Equipamento *</label>
+              <textarea id="messageDetails" rows="4" placeholder="Conte-nos o que precisa..." required></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary btn-lg btn-full">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Enviar Solicitação à HRspace</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#inicio" class="logo">
+            <img src="/img/logo-white.png" class="imglogo" width="100px" alt="logo">
+          </a>
+          <p>
+            Especialistas na venda de computadores, upgrades de desempenho e assistência técnica informática com transparência e garantia.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Assistência</a></li>
+            <li><a href="#equipamentos">Equipamentos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contactos">Pedir Orçamento</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Serviços Principais</h4>
+          <ul class="footer-links">
+            <li><a href="#servicos">Reparação de Portáteis</a></li>
+            <li><a href="#servicos">Manutenção de Desktops</a></li>
+            <li><a href="#servicos">Upgrade SSD e Memória RAM</a></li>
+            <li><a href="#servicos">Limpeza e Pasta Térmica</a></li>
+            <li><a href="#servicos">Suporte Técnico B2B</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contactos</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i> <span>1ª paragem do Zango 3, Luanda(Endereço da Loja)</span></li>
+            <li><i class="fa-solid fa-phone"></i> <span>+244 924 487 879</span></li>
+            <li><i class="fa-solid fa-envelope"></i> <span>joice.elias90@hr-space.net</span></li>
+            <li><i class="fa-solid fa-clock"></i> <span>Seg – Sex: 08h00 às 17h00</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear"></span> HRspace. Todos os direitos reservados.</span>
+        <span>Venda de Computadores &amp; Assistência Técnica Especializada</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING WHATSAPP BUTTON ================= -->
+  <a
+    href="https://wa.me/244924487879?text=Ol%C3%A1%20HRspace!%20Gostaria%20de%20informações%20sobre%20computadores%20ou%20assist%C3%AAncia%20t%C3%A9cnica."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Falar no WhatsApp com a HRspace"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Falar no WhatsApp</span>
+  </a>
+
+  <!-- AOS Animation JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- JS Principal -->
+  <script src="script.js"></script>
+</body>
+</html>
