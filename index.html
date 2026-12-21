@@ -20,6 +20,33 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- ================= INTRO VIDEO (1x POR SESSÃO) ================= -->
+  <div id="introSplash" class="intro-splash" aria-hidden="true">
+    <video
+      id="introVideo"
+      autoplay
+      muted
+      playsinline
+      preload="auto"
+      data-desktop-src="video/video.mp4"
+      data-mobile-src="video/video_mobile.mp4"
+    >
+      <source
+        id="introSourceMobile"
+        src="video/video_mobile.mp4"
+        type="video/mp4"
+        media="(max-width: 768px) and (orientation: portrait)"
+      />
+      <source
+        id="introSourceDesktop"
+        src="video/video.mp4"
+        type="video/mp4"
+      />
+    </video>
+    <button type="button" id="skipIntroBtn" class="intro-skip-btn">
+      Saltar <i class="fa-solid fa-forward"></i>
+    </button>
+  </div>
 
   <!-- ================= HEADER ================= -->
   <header id="header">
