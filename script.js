@@ -118,3 +118,59 @@ contactForm.addEventListener('submit', (e) => {
 });
 
 //Error System
+
+// Vídeo de abertura em tela cheia (apenas 1x por sessão, sem som, 9:16 no mobile)
+(() => {
+  const STORAGE_KEY = 'hrspace_intro_seen';
+  const splash = document.getElementById('introSplash');
+  const video = document.getElementById('introVideo');
+  const skipBtn = document.getElementById('skipIntroBtn');
+
+  if (!splash || !video) return;
+
+  const alreadySeen = sessionStorage.getItem(STORAGE_KEY) === '1';
+  if (alreadySeen) {
+    splash.remove();
+    return;
+  }
+
+  const isMobileViewport = () =>
+    window.matchMedia('(max-width: 768px)').matches ||
+    window.matchMedia('(orientation: portrait)').matches && window.innerWidth <= 920;
+
+  const desktopSrc = video.dataset.desktopSrc;
+  const mobileSrc = video.dataset.mobileSrc;
+  const chosenSrc = isMobileViewport() && mobileSrc ? mobileSrc : desktopSrc;
+
+  // Remove <source> duplicados e define o src direto no <video> para garantir o ficheiro certo
+  video.querySelectorAll('source').forEach((s) => s.remove());
+  if (chosenSrc) {
+    video.src = chosenSrc;
+    video.load();
+  }
+
+  document.body.classList.add('intro-active');
+  video.muted = true;
+  video.volume = 0;
+
+  let finished = false;
+  const closeIntro = () => {
+    if (finished) return;
+    finished = true;
+    sessionStorage.setItem(STORAGE_KEY, '1');
+    splash.classList.add('is-hidden');
+    document.body.classList.remove('intro-active');
+    setTimeout(() => splash.remove(), 500);
+  };
+
+  video.play().catch(() => {
+    closeIntro();
+  });
+
+  video.addEventListener('ended', closeIntro);
+  if (skipBtn) skipBtn.addEventListener('click', closeIntro);
+
+  // Fallback de segurança caso o evento 'ended' não dispare
+  setTimeout(closeIntro, 6000);
+})();
+
